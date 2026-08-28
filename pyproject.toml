@@ -7,10 +7,12 @@ authors = [
     { name = "Ryze05", email = "rrommel5@gmail.com" }
 ]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "typer>=0.27.2",
+]
 
 [project.scripts]
-foldr = "foldr.main:main"
+foldr = "foldr.main:app"
 
 [build-system]
 requires = ["uv_build>=0.12.5,<0.13.0"]
